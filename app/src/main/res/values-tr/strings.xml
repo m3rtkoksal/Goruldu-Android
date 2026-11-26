@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_back">Geri</string>
+    <string name="action_close">Kapat</string>
+    <string name="action_cancel">Vazgeç</string>
+    <string name="action_retry">Tekrar dene</string>
+    <string name="action_delete">Sil</string>
+    <string name="default_chat_title">Sohbet</string>
+
+    <string name="percent_format">%%%1$s</string>
+    <string name="percent_accusative">%%%1$s\'%2$s</string>
+    <string-array name="accusative_units">
+        <item>ını</item>
+        <item>ini</item>
+        <item>sini</item>
+        <item>ünü</item>
+        <item>ünü</item>
+        <item>ini</item>
+        <item>sını</item>
+        <item>sini</item>
+        <item>ini</item>
+        <item>unu</item>
+    </string-array>
+    <string-array name="accusative_tens">
+        <item>ını</item>
+        <item>unu</item>
+        <item>sini</item>
+        <item>unu</item>
+        <item>ını</item>
+        <item>sini</item>
+        <item>ını</item>
+        <item>ini</item>
+        <item>ini</item>
+        <item>ını</item>
+    </string-array>
+    <string name="accusative_hundred">ünü</string>
+    <string name="duration_hours_minutes">%1$d sa %2$d dk</string>
+    <string name="duration_minutes">%1$d dk</string>
+    <plurals name="unit_messages">
+        <item quantity="other">mesaj</item>
+    </plurals>
+    <plurals name="count_messages">
+        <item quantity="other">%1$s mesaj</item>
+    </plurals>
+    <plurals name="unit_people">
+        <item quantity="other">kişi</item>
+    </plurals>
+    <plurals name="unit_active_days">
+        <item quantity="other">aktif gün</item>
+    </plurals>
+
+    <string name="card_talker">Çenesi Düşük</string>
+    <string name="card_slow_replier">Görüldü Kralı</string>
+    <string name="card_night_owl">Gece Kuşu</string>
+    <string name="card_words">Grubun sözlüğü</string>
+    <string name="card_awards">Ödül töreni</string>
+    <string name="card_roast">Yapay zeka dalgası</string>
+    <string name="card_cover">Karne</string>
+
+    <string name="welcome_title">Grubun gerçek yüzü, tek karnede.</string>
+    <string name="welcome_lead">WhatsApp sohbetini yükle. Kim çok yazıyor, kim geç dönüyor, kim gece üçte ortaya çıkıyor, kart kart önüne gelsin.</string>
+    <string name="welcome_cta">Sohbetini yükle</string>
+    <string name="welcome_secondary">Karnelerime git</string>
+
+    <string name="start_loading">Karnelerin açılıyor</string>
+
+    <string name="home_title">Karnelerim</string>
+    <string name="home_settings">Ayarlar</string>
+    <string name="home_kind_group">Grup · %1$s kişi</string>
+    <string name="home_kind_couple">Çift karnesi</string>
+    <string name="home_meta">%1$s · %2$s</string>
+    <string name="home_hook_group">%1$s grubun %2$s tek başına yazmış.</string>
+    <string name="home_hook_couple">%1$s sohbetin %2$s yazmış.</string>
+    <string name="home_new">Yeni karne çıkar</string>
+    <string name="home_open_report">Karneyi aç</string>
+    <string name="home_empty_title">Henüz karnen yok</string>
+    <string name="home_empty_text">İlk sohbetini yükle, grubun kim olduğunu birlikte görelim.</string>
+    <string name="home_empty_cta">Sohbet yükle</string>
+    <string name="home_loading">Karnelerin yükleniyor</string>
+    <string name="home_error_title">Kayıtlı karneler okunamadı</string>
+    <string name="home_error_text">Telefonun depolama alanı yanıt vermedi. Tekrar dene.</string>
+    <plurals name="home_unreadable">
+        <item quantity="other">Kayıtlı %1$d karne bozulmuş, açılamadı.</item>
+    </plurals>
+    <string name="home_delete_title">Bu karne silinsin mi?</string>
+    <string name="home_delete_text">“%1$s” bu telefondan silinecek. Bu işlem geri alınamaz.</string>
+    <string name="home_delete_failed">Karne silinemedi.</string>
+    <string name="home_long_press_hint">Silmek için karneye basılı tut.</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_restore">Satın alımları geri yükle</string>
+    <string name="settings_restore_working">Google Play\'e soruluyor</string>
+    <string name="restore_result_active">Aboneliğin etkin.</string>
+    <string name="restore_result_none">Etkin bir abonelik bulunamadı.</string>
+    <string name="restore_result_failed">Google Play\'e ulaşılamadı. Daha sonra tekrar dene.</string>
+    <string name="settings_privacy">Gizlilik politikası</string>
+    <string name="settings_terms">Kullanım koşulları</string>
+    <string name="settings_link_failed">Bu telefonda bağlantıyı açacak bir uygulama yok.</string>
+    <string name="settings_delete_all">Tüm karneleri sil</string>
+    <string name="settings_delete_all_title">Tüm karneler silinsin mi?</string>
+    <plurals name="settings_delete_all_text">
+        <item quantity="other">%1$d karne bu telefondan silinecek. Bu işlem geri alınamaz.</item>
+    </plurals>
+    <string name="settings_delete_all_empty">Silinecek karne yok.</string>
+    <string name="settings_delete_all_done">Tüm karneler silindi.</string>
+    <string name="settings_version">Sürüm %1$s</string>
+    <string name="settings_premium_active">Premium etkin</string>
+    <string name="settings_developer_premium">Geliştirici: premium\'u aç</string>
+
+    <string name="import_title">Sohbet yükle</string>
+    <string name="import_step_1">WhatsApp\'ta sohbeti aç, en üstteki isme dokun.</string>
+    <string name="import_step_2">&lt;b&gt;Sohbeti dışa aktar&lt;/b&gt;\'a bas, &lt;b&gt;Medya olmadan&lt;/b&gt;\'ı seç.</string>
+    <string name="import_step_3">Açılan listeden &lt;b&gt;Görüldü&lt;/b&gt;\'yü seç. Gerisi bizde.</string>
+    <string name="import_pick_title">Ya da dosyayı buradan seç</string>
+    <string name="import_pick_hint">.zip veya .txt</string>
+    <string name="import_sample">Örnek karneyi gör</string>
+    <string name="import_privacy">Sayılar telefonunda hesaplanır. Yapay zekaya yalnızca özet gider, mesajların saklanmaz.</string>
+    <string name="import_picker_missing">Bu telefonda dosya seçme uygulaması yok.</string>
+    <string name="import_error_title">Bu dosyayı okuyamadık</string>
+    <string name="import_error_unrecognized">Seçtiğin dosya WhatsApp dışa aktarımına benzemiyor. Sohbetin içinden \"Sohbeti dışa aktar\" ile aldığın .zip ya da .txt dosyasını seç.</string>
+    <string name="import_error_too_short_title">Bu sohbet çok kısa</string>
+    <string name="import_error_too_short">Karne için en az 20 mesaj ve yazan iki kişi gerekiyor. Daha uzun bir sohbet dene.</string>
+    <string name="import_error_unreadable">Dosya açılamadı. Taşınmış ya da silinmiş olabilir, paylaşan uygulama izni geri almış da olabilir. Dosyayı yeniden seç.</string>
+    <string name="import_error_too_large_title">Bu dosya çok büyük</string>
+    <string name="import_error_too_large">%1$d MB\'tan büyük dosyalar desteklenmiyor. Sohbeti medya olmadan dışa aktarıp tekrar dene.</string>
+    <string name="import_error_save_title">Karne kaydedilemedi</string>
+    <string name="import_error_save">Telefonda yeterli boş alan olmayabilir. Biraz yer açıp tekrar dene.</string>
+    <string name="import_error_retry">Başka dosya seç</string>
+    <string name="import_error_how">Nasıl dışa aktarılır?</string>
+    <string name="import_error_unnamed_file">Adsız dosya</string>
+
+    <string name="analyzing_chip_people">%1$s · %2$s kişi</string>
+    <string name="analyzing_unit_reading">mesaj okunuyor</string>
+    <string name="analyzing_unit_opening">Dosya açılıyor</string>
+    <string name="analyzing_step_1">Mesajlar sayıldı</string>
+    <string name="analyzing_step_2">Cevap süreleri ölçüldü</string>
+    <string name="analyzing_step_3">Gece mesajları aranıyor</string>
+    <string name="analyzing_step_4">Ödüller dağıtılıyor</string>
+    <string name="analyzing_foot">Uygulamayı kapatma, birazdan hazır.</string>
+    <string name="analyzing_progress">Analiz ilerlemesi</string>
+
+    <string name="story_subtitle">%1$s Karnesi</string>
+    <string name="story_subtitle_no_year">Karne</string>
+    <string name="story_close">Karneyi kapat</string>
+    <string name="story_share">Paylaş</string>
+    <string name="story_previous">Önceki kart</string>
+    <string name="story_next">Sonraki kart</string>
+    <string name="story_loading">Karne açılıyor</string>
+    <string name="story_missing_title">Bu karne artık burada değil</string>
+    <string name="story_missing_text">Silinmiş olabilir. Karnelerine dön.</string>
+    <string name="story_missing_action">Karnelerime git</string>
+
+    <string name="cover_lead">Ne yazdınız, kim ne kadar yazdı, kim ortadan kayboldu. Hepsi burada.</string>
+    <string name="award_eyebrow">Ödül %1$s · %2$s</string>
+    <string name="talker_note_group">Grubun %1$s tek başına yazdı.</string>
+    <string name="talker_note_couple">Sohbetin %1$s o yazdı.</string>
+    <string name="slow_note">Ona soru sorulunca ortalama bu kadar sonra dönüyor.</string>
+    <string name="slow_bubble_question">Cumartesi geliyor musun?</string>
+    <string name="slow_bubble_answer">olur</string>
+    <string name="slow_gap">%1$s sonra</string>
+    <plurals name="slow_fact_late">
+        <item quantity="other">kez 6 saatten geç döndü</item>
+    </plurals>
+    <string name="slow_fact_fastest">grubun en hızlısı: %1$s</string>
+    <string name="night_note">Mesajlarının bu kadarını gece 00:00 ile 04:00 arasında yazdı.</string>
+    <string name="night_callout">En yoğun saati &lt;b&gt;%1$s&lt;/b&gt;. O saatte yazdığı mesaj sayısı: %2$s.</string>
+    <string name="night_chart">Günün saatlerine göre mesajlar</string>
+    <string name="words_title">En çok ne dediniz?</string>
+    <string name="words_callout">\"%1$s\" %2$s kez yazıldı. Grubun resmi kelimesi bu.</string>
+    <string name="awards_title">Kalan ödüller sahiplerini buldu</string>
+    <string name="award_plan_breaker">Plan Bozan</string>
+    <string name="award_ghost">Hayalet</string>
+    <string name="award_caps_lock">Caps Lock Canavarı</string>
+    <string name="award_monologue">Kendi Kendine Konuşan</string>
+    <string name="award_drama">Dram Makinesi</string>
+    <string name="award_media_spammer">Medya Manyağı</string>
+    <string name="award_laugher">Random Atan</string>
+    <string name="award_unknown">Ödül</string>
+    <plurals name="award_value_plan_breaker">
+        <item quantity="other">%1$s kez \"gelemiyorum\" yazdı</item>
+    </plurals>
+    <plurals name="award_value_ghost">
+        <item quantity="other">%1$s gün üst üste hiç yazmadı</item>
+    </plurals>
+    <plurals name="award_value_caps_lock">
+        <item quantity="other">%1$s mesajı büyük harfle yazdı</item>
+    </plurals>
+    <plurals name="award_value_monologue">
+        <item quantity="other">araya kimse girmeden %1$s mesaj attı</item>
+    </plurals>
+    <plurals name="award_value_drama">
+        <item quantity="other">%1$s mesajında \"!!\" ya da \"??\" var</item>
+    </plurals>
+    <plurals name="award_value_media_spammer">
+        <item quantity="other">%1$s fotoğraf, video ya da çıkartma attı</item>
+    </plurals>
+    <plurals name="award_value_laugher">
+        <item quantity="other">%1$s kez klavyeye kafa attı</item>
+    </plurals>
+    <string name="award_value_unknown">%1$s</string>
+    <string name="award_row">%1$s · %2$s</string>
+    <plurals name="awards_locked_cta">
+        <item quantity="other">%1$d ödül daha var. Tamamını aç</item>
+    </plurals>
+    <string name="awards_locked_who">Kimdir</string>
+    <string name="awards_locked_reason">sebebi içeride yazıyor</string>
+
+    <string name="roast_title">Şimdi sıra dürüst olmakta</string>
+    <string name="roast_loading">Dalga yazılıyor</string>
+    <string name="roast_error_title">Dalga yüklenemedi</string>
+    <string name="roast_error_network">Sunucuya ulaşılamadı. Bağlantını kontrol edip tekrar dene.</string>
+    <string name="roast_error_not_configured">Dalga servisi henüz kullanıma açık değil.</string>
+    <string name="roast_error_rate_limited">Çok fazla istek gönderildi. Biraz bekleyip tekrar dene.</string>
+    <string name="roast_error_server">Sunucu hata döndürdü (%1$d). Daha sonra tekrar dene.</string>
+    <string name="roast_error_invalid">Sunucudan bu uygulamanın okuyamadığı bir yanıt geldi.</string>
+    <plurals name="roast_locked_cta">
+        <item quantity="other">Kalan %1$d kişinin dalgasını aç</item>
+    </plurals>
+    <string name="roast_locked_line">Bu satır karnenin tamamıyla açılıyor. Herkese ayrı bir dalga var.</string>
+    <string name="roast_locked_who">Kimdir</string>
+
+    <string name="paywall_title">Karnenin tamamını aç</string>
+    <string name="paywall_perk_1">Ödül töreninin tamamı, gizli ödüller dahil</string>
+    <string name="paywall_perk_2">Gruptaki herkese ayrı yapay zeka dalgası</string>
+    <string name="paywall_perk_3">Çıkardığın bütün karnelerde geçerli</string>
+    <string name="paywall_best">En avantajlı</string>
+    <string name="paywall_yearly">Yıllık</string>
+    <string name="paywall_weekly">Haftalık</string>
+    <string name="paywall_yearly_sub">haftası %1$s</string>
+    <string name="paywall_yearly_sub_plain">her yıl yenilenir</string>
+    <string name="paywall_weekly_sub">her hafta yenilenir</string>
+    <string name="paywall_plans">Abonelik planı</string>
+    <string name="paywall_cta">Karneyi aç</string>
+    <string name="paywall_fine">İstediğin zaman iptal edebilirsin.</string>
+    <string name="paywall_restore">Satın alımları geri yükle</string>
+    <string name="paywall_loading">Planlar yükleniyor</string>
+    <string name="paywall_unavailable_title">Planlar yüklenemedi</string>
+    <string name="paywall_unavailable_billing">Bu cihazda Google Play satın alımları kullanılamıyor.</string>
+    <string name="paywall_unavailable_products">Abonelik henüz Google Play\'de satışta değil.</string>
+    <string name="paywall_unavailable_network">Google Play\'e ulaşılamadı. Bağlantını kontrol et.</string>
+    <string name="paywall_purchasing">Google Play bekleniyor</string>
+    <string name="paywall_purchase_failed">Satın alma tamamlanamadı. Tekrar dene.</string>
+    <string name="paywall_purchase_pending">Ödemen onay bekliyor. Onaylanınca karne açılacak.</string>
+    <string name="paywall_premium_title">Karnenin tamamı açık</string>
+    <string name="paywall_premium_text">Aboneliğin etkin. Bütün ödüller ve dalgalar açıldı.</string>
+    <string name="paywall_premium_action">Karneye dön</string>
+
+    <string name="share_title">Paylaş</string>
+    <string name="share_preview">Paylaşılacak kartın önizlemesi</string>
+    <string name="share_hide_names">İsimleri gizle</string>
+    <string name="share_hide_names_hint">%1$s yerine \"%2$s\" yazar</string>
+    <string name="share_hide_names_hint_plain">İsimler baş harfe döner</string>
+    <string name="share_action_share">Paylaş</string>
+    <string name="share_action_save">Kaydet</string>
+    <string name="share_made_with">Görüldü ile hazırlandı</string>
+    <string name="share_card_group">%1$s · %2$s Karnesi</string>
+    <string name="share_cover_note">%1$s · %2$s</string>
+    <string name="share_count_people">%1$s kişi</string>
+    <string name="share_count_active_days">%1$s aktif gün</string>
+    <string name="share_times">%1$s kez</string>
+    <string name="share_chooser">Kartı paylaş</string>
+    <string name="share_saved">Galeriye kaydedildi.</string>
+    <string name="share_save_failed">Görsel kaydedilemedi.</string>
+    <string name="share_failed">Görsel hazırlanamadı.</string>
+    <string name="share_no_app">Bu telefonda görsel paylaşacak bir uygulama yok.</string>
+    <string name="share_working">Görsel hazırlanıyor</string>
+</resources>
