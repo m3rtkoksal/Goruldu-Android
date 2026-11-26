@@ -75,7 +75,7 @@ class ReportRepository @Inject constructor(
     suspend fun saveRoasts(id: String, roasts: List<RoastLine>, source: String) = mutex.withLock {
         val current = (_state.value as? ReportsState.Loaded)?.reports?.firstOrNull { it.id == id }
             ?: return@withLock
-        val updated = current.copy(roasts = roasts, roastSource = source)
+        val updated = current.copy(roasts = roasts, roastSource = source, roastEdition = CURRENT_ROAST_EDITION)
         withContext(io) { store.write(updated) }
         update { reports -> reports.map { if (it.id == id) updated else it } }
     }

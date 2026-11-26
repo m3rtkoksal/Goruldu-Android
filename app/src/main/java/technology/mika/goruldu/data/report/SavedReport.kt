@@ -11,7 +11,11 @@ data class SavedReport(
     val report: Report,
     val roasts: List<RoastLine>? = null,
     val roastSource: String? = null,
+    val roastEdition: Int? = null,
 )
+
+/** Bumped when the roast wording changes, so an older saved line is fetched again. */
+const val CURRENT_ROAST_EDITION = 2
 
 @Serializable
 data class RoastLine(

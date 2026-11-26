@@ -15,6 +15,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.blur
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -270,20 +271,33 @@ private fun AwardsPage(
     Text(stringResource(R.string.awards_title), style = displayStyle(28f, lineHeight = 1.02f), color = palette.foreground)
     Spacer(Modifier.height(10.dp))
     access.open.forEach { award ->
-        Column(Modifier.fillMaxWidth().padding(vertical = 5.dp)) {
-            Text(awardTitle(award), style = GorulduType.Eyebrow, color = palette.accent)
-            Text(award.name, style = GorulduType.BodyStrong, color = palette.foreground)
-            Text(awardSentence(award, formatter), style = GorulduType.Caption, color = palette.foreground.copy(alpha = 0.75f))
+        AwardRow(award, palette, formatter)
+    }
+    val locked = if (premium) emptyList() else report.awards.filter { it.premium }
+    if (locked.isNotEmpty()) {
+        Spacer(Modifier.height(8.dp))
+        Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+            Column(Modifier.fillMaxWidth().blur(7.dp)) {
+                locked.take(2).forEach { award ->
+                    AwardRow(award, palette, formatter)
+                }
+            }
+            GorulduButton(
+                pluralStringResource(R.plurals.awards_locked_cta, locked.size, locked.size),
+                onPaywall,
+                tone = ButtonTone.Ink,
+                leading = GorulduIcon.Lock,
+            )
         }
     }
-    if (access.lockedCount > 0) {
-        Spacer(Modifier.height(8.dp))
-        GorulduButton(
-            pluralStringResource(R.plurals.awards_locked_cta, access.lockedCount, access.lockedCount),
-            onPaywall,
-            tone = ButtonTone.Ink,
-            leading = GorulduIcon.Lock,
-        )
+}
+
+@Composable
+private fun AwardRow(award: Award, palette: StoryPalette, formatter: GorulduFormatter) {
+    Column(Modifier.fillMaxWidth().padding(vertical = 5.dp)) {
+        Text(awardTitle(award), style = GorulduType.Eyebrow, color = palette.accent)
+        Text(award.name, style = GorulduType.BodyStrong, color = palette.foreground)
+        Text(awardSentence(award, formatter), style = GorulduType.Caption, color = palette.foreground.copy(alpha = 0.75f))
     }
 }
 
@@ -316,16 +330,25 @@ private fun RoastPage(
                     Text(line.line, style = GorulduType.Body, color = palette.foreground.copy(alpha = 0.85f))
                 }
             }
-            if (access.lockedCount > 0) {
+            val locked = if (premium) emptyList() else roast.lines.drop(StoryCards.FREE_ROAST_LINES)
+            if (locked.isNotEmpty()) {
                 Spacer(Modifier.height(8.dp))
-                Text(stringResource(R.string.roast_locked_line), style = GorulduType.Caption, color = palette.foreground.copy(alpha = 0.75f))
-                Spacer(Modifier.height(10.dp))
-                GorulduButton(
-                    pluralStringResource(R.plurals.roast_locked_cta, access.lockedCount, access.lockedCount),
-                    onPaywall,
-                    tone = ButtonTone.Ink,
-                    leading = GorulduIcon.Lock,
-                )
+                Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+                    Column(Modifier.fillMaxWidth().blur(8.dp)) {
+                        locked.take(2).forEach { line ->
+                            Column(Modifier.fillMaxWidth().padding(vertical = 5.dp)) {
+                                Text(line.name, style = GorulduType.BodyStrong, color = palette.foreground)
+                                Text(line.line, style = GorulduType.Body, color = palette.foreground.copy(alpha = 0.85f))
+                            }
+                        }
+                    }
+                    GorulduButton(
+                        pluralStringResource(R.plurals.roast_locked_cta, locked.size, locked.size),
+                        onPaywall,
+                        tone = ButtonTone.Ink,
+                        leading = GorulduIcon.Lock,
+                    )
+                }
             }
         }
     }

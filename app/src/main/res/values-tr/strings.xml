@@ -202,8 +202,6 @@
     <plurals name="awards_locked_cta">
         <item quantity="other">%1$d ödül daha var. Tamamını aç</item>
     </plurals>
-    <string name="awards_locked_who">Kimdir</string>
-    <string name="awards_locked_reason">sebebi içeride yazıyor</string>
 
     <string name="roast_title">Şimdi sıra dürüst olmakta</string>
     <string name="roast_loading">Dalga yazılıyor</string>
@@ -216,8 +214,6 @@
     <plurals name="roast_locked_cta">
         <item quantity="other">Kalan %1$d kişinin dalgasını aç</item>
     </plurals>
-    <string name="roast_locked_line">Bu satır karnenin tamamıyla açılıyor. Herkese ayrı bir dalga var.</string>
-    <string name="roast_locked_who">Kimdir</string>
 
     <string name="paywall_title">Karnenin tamamını aç</string>
     <string name="paywall_perk_1">Ödül töreninin tamamı, gizli ödüller dahil</string>

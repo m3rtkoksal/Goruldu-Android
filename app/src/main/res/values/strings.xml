@@ -224,8 +224,6 @@
         <item quantity="one">%1$d more award. Unlock all</item>
         <item quantity="other">%1$d more awards. Unlock all</item>
     </plurals>
-    <string name="awards_locked_who">Who is it</string>
-    <string name="awards_locked_reason">the reason is written inside</string>
 
     <string name="roast_title">Time to be honest</string>
     <string name="roast_loading">Writing the roast</string>
@@ -239,8 +237,6 @@
         <item quantity="one">Unlock the roast for %1$d more person</item>
         <item quantity="other">Unlock the roast for the other %1$d people</item>
     </plurals>
-    <string name="roast_locked_line">This line opens with the full report card. Everyone gets a separate one.</string>
-    <string name="roast_locked_who">Who is it</string>
 
     <string name="paywall_title">Unlock the whole report card</string>
     <string name="paywall_perk_1">The full award ceremony, hidden awards included</string>

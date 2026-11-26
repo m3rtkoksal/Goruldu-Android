@@ -14,6 +14,7 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import technology.mika.goruldu.data.billing.EntitlementRepository
+import technology.mika.goruldu.data.report.CURRENT_ROAST_EDITION
 import technology.mika.goruldu.data.report.ReportRepository
 import technology.mika.goruldu.data.report.ReportsState
 import technology.mika.goruldu.data.report.RoastLine
@@ -72,10 +73,10 @@ class StoryViewModel @Inject constructor(
         viewModelScope.launch {
             reports.observe(reportId).collect { saved ->
                 val lines = saved?.roasts
-                if (lines != null) {
+                if (saved != null && lines != null && saved.roastEdition == CURRENT_ROAST_EDITION) {
                     roast.value = RoastState.Ready(lines)
                 } else if (saved != null) {
-                    fetch(saved)
+                    fetch(saved, force = saved.roasts != null)
                 }
             }
         }
@@ -93,7 +94,7 @@ class StoryViewModel @Inject constructor(
 
     private fun fetch(saved: SavedReport, force: Boolean = false) {
         if (fetchJobRunning && !force) return
-        if (saved.roasts != null && !force) return
+        if (saved.roasts != null && saved.roastEdition == CURRENT_ROAST_EDITION && !force) return
         fetchJobRunning = true
         viewModelScope.launch {
             roast.value = RoastState.Loading
