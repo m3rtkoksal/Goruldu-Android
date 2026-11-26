@@ -22,6 +22,8 @@ fun setting(name: String): String =
 
 fun quoted(value: String): String = "\"" + value.replace("\\", "\\\\").replace("\"", "\\\"") + "\""
 
+private val RENDER_API_BASE_URL = "https://goruldu-api.onrender.com"
+
 android {
     namespace = "technology.mika.goruldu"
     compileSdk {
@@ -40,13 +42,13 @@ android {
 
     buildTypes {
         debug {
-            val debugBaseUrl = setting("GORULDU_DEBUG_API_BASE_URL").ifEmpty { "http://10.0.2.2:5831" }
+            val debugBaseUrl = setting("GORULDU_DEBUG_API_BASE_URL").ifEmpty { RENDER_API_BASE_URL }
             buildConfigField("String", "API_BASE_URL", quoted(debugBaseUrl))
             buildConfigField("String", "APP_KEY", quoted(setting("GORULDU_APP_KEY")))
         }
         release {
             isMinifyEnabled = false
-            buildConfigField("String", "API_BASE_URL", quoted(setting("GORULDU_API_BASE_URL")))
+            buildConfigField("String", "API_BASE_URL", quoted(setting("GORULDU_API_BASE_URL").ifEmpty { RENDER_API_BASE_URL }))
             buildConfigField("String", "APP_KEY", quoted(setting("GORULDU_APP_KEY")))
         }
     }

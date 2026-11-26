@@ -17,7 +17,7 @@ import technology.mika.goruldu.data.roast.RoastApi
 @InstallIn(SingletonComponent::class)
 object NetworkModule {
 
-    private const val TIMEOUT_SECONDS = 15L
+    private const val TIMEOUT_SECONDS = 60L
     private const val JSON_MEDIA_TYPE = "application/json; charset=UTF-8"
 
     /** Retrofit insists on a base URL; every call passes its full address, so this one is never contacted. */
