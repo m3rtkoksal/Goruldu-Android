@@ -1,0 +1,12 @@
+# Copy this file to local.properties and fill it in. local.properties is ignored by git.
+
+# Path to the Android SDK on this machine.
+sdk.dir=/home/you/android-sdk
+
+# Roast backend for release builds. Leave empty until a real server exists.
+GORULDU_API_BASE_URL=
+GORULDU_APP_KEY=
+
+# Optional: override the debug backend address (default http://10.0.2.2:5831, the emulator's host machine).
+# Cleartext HTTP is allowed only for 10.0.2.2 in debug builds.
+# GORULDU_DEBUG_API_BASE_URL=http://10.0.2.2:5831
