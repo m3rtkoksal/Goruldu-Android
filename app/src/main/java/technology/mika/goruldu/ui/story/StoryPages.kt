@@ -19,6 +19,7 @@ import androidx.compose.ui.draw.blur
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -44,6 +45,7 @@ import technology.mika.goruldu.ui.format.rememberFormatter
 import technology.mika.goruldu.ui.theme.GorulduMetrics
 import technology.mika.goruldu.ui.theme.GorulduType
 import technology.mika.goruldu.ui.theme.StoryPalette
+import technology.mika.goruldu.ui.theme.bodyStyle
 import technology.mika.goruldu.ui.theme.displayStyle
 
 @Composable
@@ -83,7 +85,14 @@ private fun Eyebrow(text: String, palette: StoryPalette) {
 
 @Composable
 private fun BigName(name: String, palette: StoryPalette) {
-    AutoSizeText(name, displayStyle(52f, lineHeight = 0.95f), palette.foreground, maxLines = 2, minFontSize = 22.sp)
+    val long = name.length > 18
+    AutoSizeText(
+        name,
+        if (long) bodyStyle(34f, FontWeight.Bold, lineHeight = 1.12f, tracking = -0.02f) else displayStyle(52f, lineHeight = 0.95f),
+        palette.foreground,
+        maxLines = if (long) 3 else 2,
+        minFontSize = if (long) 22.sp else 22.sp,
+    )
 }
 
 @Composable

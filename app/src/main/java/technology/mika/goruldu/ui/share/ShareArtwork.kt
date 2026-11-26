@@ -10,6 +10,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import technology.mika.goruldu.R
@@ -22,6 +23,7 @@ import technology.mika.goruldu.ui.format.GorulduFormatter
 import technology.mika.goruldu.ui.format.maskName
 import technology.mika.goruldu.ui.story.paletteOf
 import technology.mika.goruldu.ui.theme.GorulduType
+import technology.mika.goruldu.ui.theme.bodyStyle
 import technology.mika.goruldu.ui.theme.displayStyle
 
 @Composable
@@ -39,9 +41,13 @@ fun ShareArtwork(
         Spacer(Modifier.height(12.dp))
         Text(
             report.title,
-            style = displayStyle(28f, lineHeight = 1f),
+            style = if (report.title.length > 18) {
+                bodyStyle(22f, FontWeight.Bold, lineHeight = 1.15f, tracking = -0.02f)
+            } else {
+                displayStyle(28f, lineHeight = 1f)
+            },
             color = palette.foreground,
-            maxLines = 2,
+            maxLines = if (report.title.length > 18) 3 else 2,
             overflow = TextOverflow.Ellipsis,
         )
         val year = report.year
